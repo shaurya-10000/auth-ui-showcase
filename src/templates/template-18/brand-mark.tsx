@@ -21,7 +21,7 @@ export default function BrandMark({ brand, isDark }: BrandMarkProps) {
       ) : (
         <span
           aria-hidden="true"
-          className={`flex h-8 w-8 items-center justify-center rounded-lg text-xs font-semibold ${isDark ? "bg-white text-zinc-950" : "bg-[var(--brand)] text-white"}`}
+          className={`flex h-8 w-8 items-center justify-center rounded-lg text-xs font-semibold ${isDark ? "bg-white text-[color:var(--btn-text)]" : "bg-[var(--brand)] text-[color:var(--btn-text)]"}`}
         >
           {brand.name.charAt(0).toUpperCase()}
         </span>
